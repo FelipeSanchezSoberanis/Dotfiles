@@ -1,7 +1,7 @@
 {
   "plugins": {
     "aerial.nvim": {
-      "rev": "28fe6e822ae344544c379d60fcb13c9519a1f08a",
+      "rev": "2f9fb98946b915c327e6d918508af53d59d9952a",
       "src": "https://github.com/stevearc/aerial.nvim"
     },
     "catppuccin": {
@@ -29,15 +29,15 @@
       "src": "https://github.com/FelipeSanchezSoberanis/copy-path"
     },
     "fzf-lua": {
-      "rev": "22f0bbd3140a8a3b34fec75e5a640513ca6d4ce3",
+      "rev": "95fc5ce26f6be47d54817574589f91c3306dbbe2",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
-      "rev": "ef707fb93301a9b856f36eae4c8f56f5b988a794",
+      "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "indent-blankline.nvim": {
-      "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
+      "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
     },
     "lualine.nvim": {
@@ -45,11 +45,11 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "mini.align": {
-      "rev": "a7f24f57e68a72fd6c19e442288ab835a9c40cdd",
+      "rev": "b66a8300762ba0ec34236c995f6d45031f9d089c",
       "src": "https://github.com/nvim-mini/mini.align"
     },
     "nerdcommenter": {
-      "rev": "a462bbda1e26f44fb3d3eb9d9d1c6a07aa98e665",
+      "rev": "99b7a8dfa9dbb3a227b193c8909997ce85b3dbae",
       "src": "https://github.com/preservim/nerdcommenter"
     },
     "nerdtree": {
@@ -69,19 +69,19 @@
       "src": "https://github.com/mfussenegger/nvim-jdtls"
     },
     "nvim-lspconfig": {
-      "rev": "443d92c6bea761ab54cdde46fb197a2b4d614bdd",
+      "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-context": {
-      "rev": "8decd73460d26ef0a0befb745d022dd1fc2c38b8",
+      "rev": "67f432e59ebddc2a65535b81750cb68e73d11e01",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-context"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -89,7 +89,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "schemastore.nvim": {
-      "rev": "df82e0f927cbd20169265733d909b1c7042ce180",
+      "rev": "fedd44cc5302fb574bee8342e076df752d3873e8",
       "src": "https://github.com/b0o/schemastore.nvim"
     },
     "todo-comments.nvim": {
